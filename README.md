@@ -10,8 +10,8 @@ Passionate about building software that solves real-world problems while continu
 ## 🚀 About Me
 
 - 🎓 Third-year B.Tech Computer Science & Engineering Student
-- 💻 Interested in Software Development and Backend Engineering
-- 🌱 Currently learning Java, Spring Boot, Hibernate and DSA
+- 💻 Interested in Software Development 
+- 🌱 Currently learning Java and DSA
 - 🔍 Strengthening Core CS subjects: OOPs, DBMS, SQL, SDLC & STLC
 - ⚡ Love solving programming and aptitude problems
 - 🎯 Looking for Software Engineering Internship & Placement Opportunities
@@ -48,6 +48,13 @@ Passionate about building software that solves real-world problems while continu
 
 ## 🚀 Featured Projects
 
+### 🎙️ AI Accent Coach
+
+- Command-line application
+- AI-assisted pronunciation improvement
+- Focused on user interaction and learning assistance
+
+---
 ### 🍽️ Recipe Hub
 
 - Responsive Web Application
@@ -57,13 +64,6 @@ Passionate about building software that solves real-world problems while continu
 
 ---
 
-### 🎙️ AI Accent Coach
-
-- Command-line application
-- AI-assisted pronunciation improvement
-- Focused on user interaction and learning assistance
-
----
 
 ## 📊 GitHub Stats
 
