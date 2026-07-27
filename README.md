@@ -40,23 +40,13 @@ Passionate about building software that solves real-world problems while continu
 ## 📚 Currently Learning
 
 - Java Development
-- Spring Boot
-- Hibernate & JPA
+- React
 - REST APIs
 - Data Structures & Algorithms
 
 ---
 
 ## 🚀 Featured Projects
-
-### 🧠 NeuroBees – AI-Based Autism Screening Platform
-
-- Contributed to research and platform development
-- Worked on developmental screening methodologies
-- Focused on user accessibility and ethical AI
-- Assisted in data analysis and platform design
-
----
 
 ### 🍽️ Recipe Hub
 
@@ -72,24 +62,6 @@ Passionate about building software that solves real-world problems while continu
 - Command-line application
 - AI-assisted pronunciation improvement
 - Focused on user interaction and learning assistance
-
----
-
-## 🏆 Achievements
-
-🏅 Finalist – Ideathon Infotsav'25 (ABV-IIITM Gwalior)
-
-🏅 Finalist – DRON 24-Hour Codathon
-
----
-
-## 📜 Certifications
-
-✔ Google AI Essentials – Coursera
-
-✔ Full Stack Web Development – Softpro India
-
-✔ Generative & Agentic AI Workshop – IIT Roorkee
 
 ---
 
