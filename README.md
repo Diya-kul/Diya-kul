@@ -9,7 +9,7 @@ Passionate about building software that solves real-world problems while continu
 
 ## 🚀 About Me
 
-- 🎓 Third-year B.Tech Computer Science & Engineering Student
+- 🎓 B.Tech Computer Science & Engineering Student
 - 💻 Interested in Software Development 
 - 🌱 Currently learning Java and DSA
 - 🔍 Strengthening Core CS subjects: OOPs, DBMS, SQL, SDLC & STLC
