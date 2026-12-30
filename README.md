@@ -3,7 +3,7 @@
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=A67B5B&center=true&vCenter=true&width=600&lines=Software+Developer+%7C+Available+for+Immediate+Joining;Full-Stack+Web+Apps+(React+%2B+Spring+Boot+%2B+MySQL);Ready+to+Ship+Code%2C+Fix+Bugs+%26+Contribute;Let's+Build+Something+Impactful+Together!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A67B5B&center=true&vCenter=true&width=650&lines=Software+Developer+%7C+Available+for+Immediate+Joining;Full-Stack+Web+Apps+%28React+%2B+Spring+Boot+%2B+MySQL%29;Ready+to+Ship+Code%2C+Fix+Bugs+%26+Contribute;Let%27s+Build+Something+Impactful+Together!" alt="Typing SVG" />
 </p>
 
 <!-- Profile Views & Direct Email CTA -->
