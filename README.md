@@ -1,103 +1,128 @@
-<h1 align="center">Hi 👋, I'm Diya Dewa</h1>
-<h3 align="center">Aspiring Software Engineer | CSE Undergraduate | Problem Solver</h3>
+<!-- Animated Waving Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:A67B5B&height=150&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Diya%20Dewa&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+
+<!-- Animated Typing Subtitle -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=A67B5B&center=true&vCenter=true&width=600&lines=Software+Developer+%7C+Available+for+Immediate+Joining;Full-Stack+Web+Apps+(React+%2B+Spring+Boot+%2B+MySQL);Ready+to+Ship+Code%2C+Fix+Bugs+%26+Contribute;Let's+Build+Something+Impactful+Together!" alt="Typing SVG" />
+</p>
+
+<!-- Profile Views & Direct Email CTA -->
+<p align="center">
+  <a href="mailto:kulshrestha05diya@gmail.com">
+    <img src="https://img.shields.io/badge/Hire%20Me%20%2F%20Contact-kulshrestha05diya%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Diya" />
+  </a>
+</p>
 
 <p align="center">
-Passionate about building software that solves real-world problems while continuously learning new technologies.
+  <b>I build clean, reliable software—and I'm ready to hit the ground running from Day 1.</b>
 </p>
 
 ---
 
-## 🚀 About Me
+## 🎯 Why Work With Me?
 
-- 🎓 B.Tech Computer Science & Engineering Student
-- 💻 Interested in Software Development 
-- 🌱 Currently learning Java and DSA
-- 🔍 Strengthening Core CS subjects: OOPs, DBMS, SQL, SDLC & STLC
-- ⚡ Love solving programming and aptitude problems
-- 🎯 Looking for Software Engineering Internship & Placement Opportunities
+- ⚡ **Immediate Joining:** Ready to step into a **Software Developer** role right away—no long notice periods, just quick onboarding and real output.
+- 🛠️ **Full-Stack Execution:** Comfortable across the stack—from responsive, user-friendly interfaces in **React & TypeScript** to secure backend logic with **Spring Boot & MySQL**.
+- 🤝 **Open to All Contributions:** Whether it's shipping a new feature, squashing bugs, reviewing PRs, collaborating on open source, or pairing up for a project—I'm eager to jump in and add value.
+- 🧠 **First-Principles Problem Solver:** Backed by strong fundamentals in **DSA (C++ & JavaScript), OOPs, DBMS, SQL, OS & Computer Networks**, I focus on writing maintainable code that solves actual problems.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-
-### Web Development
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postr=white)
-
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
----
-
-## 📚 Currently Learning
-
-- Java Development
-- React
-- REST APIs
-- Data Structures & Algorithms
-
----
-
-## 🚀 Featured Projects
-
-### 🎙️ AI Accent Coach
-
-- Command-line application
-- AI-assisted pronunciation improvement
-- Focused on user interaction and learning assistance
-
----
-### 🍽️ Recipe Hub
-
-- Responsive Web Application
-- Built using HTML, CSS and JavaScript
-- Search & filtering functionality
-- Dynamic content rendering
-
----
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Diya-kul&show_icons=true&theme=tokyonight" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diya-kul&layout=compact&theme=tokyonight" height="170"/>
-
+**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,java,ts,js,py&theme=dark" alt="Languages" />
 </p>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Diya-kul&theme=tokyonight"/>
+**Frontend & Backend**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,spring,mysql,sqlite&theme=dark" alt="Frontend & Backend" />
+</p>
+
+**Tools & Platforms**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Tools & Platforms" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
+## 💻 Proof of Work — Featured Projects
+*Click any project below to inspect the architecture and details:*
 
-[![Diya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Diya-kul&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<details open>
+  <summary><b>🏦 Banking Management System</b> — Full-Stack Web App</summary>
+  <br>
+  <ul>
+    <li>A full-stack banking portal supporting secure customer onboarding, JWT-based authentication, and core account operations.</li>
+    <li><b>Stack:</b> React, Vite, React Router, Axios, Spring Boot, Spring Security, MySQL</li>
+    <li><b>Highlights:</b> Engineered HTTP 409 optimistic-locking retry handling for safe concurrent transactions and clean role-based API integration.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🍽️ Restaurant Management System</b> — Console / CLI App</summary>
+  <br>
+  <ul>
+    <li>A menu-driven restaurant management system designed to streamline order processing, billing calculations, and record handling through a command-line interface.</li>
+    <li><a href="https://github.com/Diya-kul/Restaurant-Management-System">View Repository</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🎙️ AI Accent Coach</b> — CLI Application</summary>
+  <br>
+  <ul>
+    <li>An interactive command-line tool built to assist with pronunciation improvement and spoken language practice using AI-driven feedback.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🍳 Recipe Hub</b> — Responsive Web App</summary>
+  <br>
+  <ul>
+    <li>A clean, responsive recipe discovery platform that lets users browse, search, and filter dishes dynamically.</li>
+    <li><b>Stack:</b> HTML, CSS, JavaScript</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>⚡ Problem Solving & DSA</b> — C++ & JavaScript</summary>
+  <br>
+  <ul>
+    <li>Consistent, hands-on practice building strong algorithmic thinking and clean code habits.</li>
+    <li><a href="https://github.com/Diya-kul/Problem-Solving">Problem-Solving (C++)</a> — Core DSA & competitive programming solutions in C++.</li>
+    <li><a href="https://github.com/Diya-kul/30-Days-of-JavaScript-with-LC">30-Days-of-JavaScript-with-LC</a> — Daily JavaScript fundamentals, closures, promises, and LeetCode practice.</li>
+  </ul>
+</details>
 
 ---
 
-## 🌐 Connect with Me
+## 📊 GitHub Activity
 
-📧 Email: **kulshrestha05diya@gmail.com**
-
-💼 LinkedIn: https://linkedin.com/in/diya-dewa-826204299
-
-💻 GitHub: https://github.com/Diya-kul
-
----
+<img src="[https://github-readme-stats.vercel.app/](https://github-readme-stats.vercel.app/)...">
 
 <p align="center">
-⭐ Thanks for visiting my profile! ⭐
+  <img src="https://streak-stats.demolab.com?user=Diya-kul&theme=transparent&ring=A67B5B&fire=A67B5B&currStreakLabel=A67B5B&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&border=30363d" alt="GitHub Streak" />
 </p>
+
+<p align="center">
+  <img width="180%" src="https://github-readme-activity-graph.vercel.app/graph?username=Diya-kul&bg_color=0d1117&color=c9d1d9&line=A67B5B&point=ffffff&area=true&area_color=A67B5B&hide_border=true" alt="Diya's GitHub Activity Graph" />
+</p>
+
+---
+
+## 📬 Let's Connect & Build Together
+
+Looking for a **Software Developer who can join immediately**, learn fast, and care deeply about the code she ships? Or have an interesting repo, bug, or idea you want an extra pair of hands on?
+
+**Drop me an email—I reply fast and I'm always excited to talk code, teams, and opportunities.**
+
+<p align="center">
+  <a href="mailto:kulshrestha05diya@gmail.com">
+    <img src="https://img.shields.io/badge/Send%20an%20Email-kulshrestha05diya%40gmail.com-A67B5B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
+  </a>
+</p>
+
+<!-- Animated Waving Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A67B5B,100:1a1a1a&height=100&section=footer" />
